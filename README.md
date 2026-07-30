@@ -1,16 +1,44 @@
-# React + Vite
+# Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
 
-Currently, two official plugins are available:
+## Short description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A CRUD todo list app built with React and Vite. Add, view, and manage tasks through a small set of focused components.
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React, Vite, JavaScript (ES6+), CSS
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Add new todos through a dedicated input component
+- Display todos as individual cards
+- A list component that renders and manages the full set of todos
+- Full create, read, update, and delete functionality for tasks
+
+## The process
+
+This was built around three small components with clear responsibilities: an input component for creating todos, a list component for rendering them, and a card component for displaying (and acting on) each individual todo. Splitting things this way made the create/update/delete logic easier to reason about, since each piece only needed to worry about its own part of the UI.
+
+## What I learned
+
+- Structuring a CRUD app into input, list, and item components with clear responsibilities
+- Lifting state up to a parent component so the input, list, and individual cards can all stay in sync
+- Passing update and delete handlers down as props to individual todo cards
+- Setting up a React project from scratch with Vite
+
+## How it can be improved
+
+- Persist todos to local storage or a small backend so they survive a page refresh
+- Add the ability to mark todos as complete separately from editing or deleting them
+- Add due dates or priority levels to each todo
+- Add filtering (all / active / completed)
+
+## How to run the project
+
+1. Clone the repo and run `npm install`
+2. Run `npm run dev` to start the Vite dev server
+3. Open the local URL shown in the terminal
